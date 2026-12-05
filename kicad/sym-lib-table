@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "JRPD_Common_Library") (type "KiCad") (uri "C:/Users/eptb4/Fall-2026/JRPD/JRPD_Sensor_Telemetry/lib/JRPD_Common_Library/JRPD_Common_Library.kicad_sym") (options "") (descr ""))
+)

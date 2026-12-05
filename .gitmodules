@@ -1,0 +1,3 @@
+[submodule "lib/JRPD_Common_Library"]
+	path = lib/JRPD_Common_Library
+	url = https://github.com/Evan-Baumgartner/JRPD_Common_Library_KiCad.git
